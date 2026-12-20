@@ -1,51 +1,51 @@
 {
-  "checkedAt": "2026-12-20T05:28:16.580Z",
+  "checkedAt": "2026-12-20T11:02:16.297Z",
   "sourceStatus": "ok",
   "sourceName": "Global Disaster Alert and Coordination System, GDACS",
   "sourceUrl": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/events4app",
   "coverage": "Worldwide sudden-onset disaster events tracked by GDACS; not a complete national emergency-alert feed",
   "events": [
     {
-      "id": "EQ-1583477",
-      "episodeId": "1753487",
+      "id": "EQ-1583493",
+      "episodeId": "1753509",
       "eventType": "EQ",
       "eventName": "Earthquake",
-      "title": "Earthquake in Indonesia",
-      "country": "Indonesia",
-      "iso3": "IDN",
+      "title": "Earthquake in Northern Mid-Atlantic Ridge",
+      "country": "Northern Mid-Atlantic Ridge",
+      "iso3": "",
       "alertLevel": "green",
-      "severity": "Magnitude 4.6M, Depth:73.315km",
-      "startedAt": "2026-12-20T04:49:09",
-      "endsAt": "2026-12-20T04:49:09",
-      "updatedAt": "2026-12-20T05:23:05",
+      "severity": "Magnitude 5.4M, Depth:10km",
+      "startedAt": "2026-12-20T08:56:45",
+      "endsAt": "2026-12-20T08:56:45",
+      "updatedAt": "2026-12-20T11:01:44",
       "source": "NEIC",
       "isCurrent": true,
       "coordinates": [
-        130.3766,
-        -5.3676
+        -27.619,
+        45.951
       ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1583477&episodeid=1753487&eventtype=EQ"
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1583493&episodeid=1753509&eventtype=EQ"
     },
     {
-      "id": "WF-1034324",
-      "episodeId": "21",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Benin, Burkina Faso",
-      "country": "Benin, Burkina Faso",
-      "iso3": "BEN",
+      "id": "EQ-1583502",
+      "episodeId": "1753518",
+      "eventType": "EQ",
+      "eventName": "Earthquake",
+      "title": "Earthquake in Southern Mid-Atlantic Ridge",
+      "country": "Southern Mid-Atlantic Ridge",
+      "iso3": "",
       "alertLevel": "green",
-      "severity": "Green impact for forestfire in 18935 ha",
-      "startedAt": "2026-12-05T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T05:15:28",
-      "source": "GWIS",
+      "severity": "Magnitude 4.7M, Depth:10km",
+      "startedAt": "2026-12-20T09:44:15",
+      "endsAt": "2026-12-20T09:44:15",
+      "updatedAt": "2026-12-20T10:44:26",
+      "source": "NEIC",
       "isCurrent": true,
       "coordinates": [
-        1.3512,
-        10.9799
+        -16.2558,
+        -43.9571
       ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034324&episodeid=21&eventtype=WF"
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1583502&episodeid=1753518&eventtype=EQ"
     },
     {
       "id": "WF-1034371",
@@ -59,7 +59,7 @@
       "severity": "Green impact for forestfire in 118443 ha",
       "startedAt": "2026-12-05T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T05:14:26",
+      "updatedAt": "2026-12-20T10:24:20",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
@@ -80,7 +80,7 @@
       "severity": "Green impact for forestfire in 15200 ha",
       "startedAt": "2026-12-05T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T05:13:53",
+      "updatedAt": "2026-12-20T10:23:38",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
@@ -88,48 +88,6 @@
         5.5516
       ],
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034424&episodeid=13&eventtype=WF"
-    },
-    {
-      "id": "WF-1034518",
-      "episodeId": "7",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic, South Sudan",
-      "country": "Central African Republic, South Sudan",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 8690 ha",
-      "startedAt": "2026-12-05T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T05:12:30",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        24.3923,
-        7.9578
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034518&episodeid=7&eventtype=WF"
-    },
-    {
-      "id": "WF-1034452",
-      "episodeId": "7",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Ghana",
-      "country": "Ghana",
-      "iso3": "GHA",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 9337 ha",
-      "startedAt": "2026-12-06T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T05:12:12",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        -0.3754,
-        7.0737
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034452&episodeid=7&eventtype=WF"
     },
     {
       "id": "WF-1034517",
@@ -143,7 +101,7 @@
       "severity": "Green impact for forestfire in 41133 ha",
       "startedAt": "2026-12-06T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T05:11:36",
+      "updatedAt": "2026-12-20T10:12:48",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
@@ -153,130 +111,151 @@
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034517&episodeid=15&eventtype=WF"
     },
     {
-      "id": "WF-1034514",
-      "episodeId": "6",
+      "id": "WF-1034639",
+      "episodeId": "3",
       "eventType": "WF",
       "eventName": "Wildfire",
-      "title": "Forest fires in Nigeria",
-      "country": "Nigeria",
-      "iso3": "NGA",
+      "title": "Forest fires in Benin, Nigeria",
+      "country": "Benin, Nigeria",
+      "iso3": "BEN",
       "alertLevel": "green",
-      "severity": "Green impact for forestfire in 5931 ha",
-      "startedAt": "2026-12-07T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T05:09:09",
+      "severity": "Green impact for forestfire in 7732 ha",
+      "startedAt": "2026-12-06T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T10:09:40",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
-        5.4026,
-        8.3575
+        3.9526,
+        10.2551
       ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034514&episodeid=6&eventtype=WF"
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034639&episodeid=3&eventtype=WF"
     },
     {
-      "id": "WF-1034445",
+      "id": "FL-1104328",
+      "episodeId": "1",
+      "eventType": "FL",
+      "eventName": "Flood",
+      "title": "Flood in Italy",
+      "country": "Italy",
+      "iso3": "ITA",
+      "alertLevel": "green",
+      "severity": "Magnitude 0",
+      "startedAt": "2026-12-17T01:00:00",
+      "endsAt": "2026-12-19T01:00:00",
+      "updatedAt": "2026-12-20T10:06:47",
+      "source": "GLOFAS",
+      "isCurrent": true,
+      "coordinates": [
+        9.158,
+        44.4113
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1104328&episodeid=1&eventtype=FL"
+    },
+    {
+      "id": "FL-1104311",
+      "episodeId": "7",
+      "eventType": "FL",
+      "eventName": "Flood",
+      "title": "Flood in Paraguay",
+      "country": "Paraguay",
+      "iso3": "PRY",
+      "alertLevel": "green",
+      "severity": "Magnitude 0",
+      "startedAt": "2026-11-27T01:00:00",
+      "endsAt": "2026-12-20T01:00:00",
+      "updatedAt": "2026-12-20T10:05:26",
+      "source": "GLOFAS",
+      "isCurrent": true,
+      "coordinates": [
+        -57.4927,
+        -25.2665
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1104311&episodeid=7&eventtype=FL"
+    },
+    {
+      "id": "FL-1104167",
+      "episodeId": "40",
+      "eventType": "FL",
+      "eventName": "Flood",
+      "title": "Flood in Ecuador",
+      "country": "Ecuador",
+      "iso3": "ECU",
+      "alertLevel": "green",
+      "severity": "Magnitude 0",
+      "startedAt": "2026-09-15T01:00:00",
+      "endsAt": "2026-12-20T01:00:00",
+      "updatedAt": "2026-12-20T10:03:47",
+      "source": "GLOFAS",
+      "isCurrent": true,
+      "coordinates": [
+        -80.2631,
+        -1.1945
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL"
+    },
+    {
+      "id": "FL-1104305",
       "episodeId": "9",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
-      "iso3": "SSD",
+      "eventType": "FL",
+      "eventName": "Flood",
+      "title": "Flood in Argentina",
+      "country": "Argentina",
+      "iso3": "ARG",
       "alertLevel": "green",
-      "severity": "Green impact for forestfire in 8346 ha",
-      "startedAt": "2026-12-07T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T05:08:11",
-      "source": "GWIS",
+      "severity": "Magnitude 0",
+      "startedAt": "2026-11-26T01:00:00",
+      "endsAt": "2026-12-20T01:00:00",
+      "updatedAt": "2026-12-20T10:03:22",
+      "source": "GLOFAS",
       "isCurrent": true,
       "coordinates": [
-        27.2345,
-        6.7248
+        -58.539,
+        -34.46
       ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034445&episodeid=9&eventtype=WF"
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1104305&episodeid=9&eventtype=FL"
     },
     {
-      "id": "WF-1034363",
-      "episodeId": "10",
+      "id": "WF-1034664",
+      "episodeId": "1",
       "eventType": "WF",
       "eventName": "Wildfire",
       "title": "Forest fires in Ghana",
       "country": "Ghana",
       "iso3": "GHA",
       "alertLevel": "green",
-      "severity": "Green impact for forestfire in 9329 ha",
+      "severity": "Green impact for forestfire in 5053 ha",
       "startedAt": "2026-12-07T00:00:00",
       "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T05:07:43",
+      "updatedAt": "2026-12-20T10:03:20",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
-        -0.2838,
-        7.9434
+        -1.2065,
+        8.8483
       ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034363&episodeid=10&eventtype=WF"
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034664&episodeid=1&eventtype=WF"
     },
     {
-      "id": "WF-1034366",
-      "episodeId": "15",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
-      "iso3": "SSD",
+      "id": "FL-1104253",
+      "episodeId": "142",
+      "eventType": "FL",
+      "eventName": "Flood",
+      "title": "Flood in Indonesia",
+      "country": "Indonesia",
+      "iso3": "IDN",
       "alertLevel": "green",
-      "severity": "Green impact for forestfire in 14167 ha",
-      "startedAt": "2026-12-07T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T05:07:15",
-      "source": "GWIS",
+      "severity": "Magnitude 0",
+      "startedAt": "2026-10-24T01:00:00",
+      "endsAt": "2026-12-20T01:00:00",
+      "updatedAt": "2026-12-20T10:03:12",
+      "source": "GLOFAS",
       "isCurrent": true,
       "coordinates": [
-        28.3574,
-        6.3196
+        100.6133,
+        -0.5828
       ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034366&episodeid=15&eventtype=WF"
-    },
-    {
-      "id": "WF-1034390",
-      "episodeId": "17",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Australia",
-      "country": "Australia",
-      "iso3": "AUS",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 17851 ha",
-      "startedAt": "2026-12-07T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T05:06:56",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        119.8758,
-        -32.3211
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034390&episodeid=17&eventtype=WF"
-    },
-    {
-      "id": "WF-1034309",
-      "episodeId": "19",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 20372 ha",
-      "startedAt": "2026-12-07T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T05:06:49",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        29.2766,
-        6.0383
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034309&episodeid=19&eventtype=WF"
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=142&eventtype=FL"
     },
     {
       "id": "WF-1034451",
@@ -290,7 +269,7 @@
       "severity": "Green impact for forestfire in 22878 ha",
       "startedAt": "2026-12-07T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T05:06:45",
+      "updatedAt": "2026-12-20T09:43:11",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
@@ -311,7 +290,7 @@
       "severity": "Green impact for forestfire in 28291 ha",
       "startedAt": "2026-12-07T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T05:06:40",
+      "updatedAt": "2026-12-20T09:42:17",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
@@ -332,7 +311,7 @@
       "severity": "Green impact for forestfire in 30954 ha",
       "startedAt": "2026-12-07T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T05:06:33",
+      "updatedAt": "2026-12-20T09:41:31",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
@@ -342,130 +321,25 @@
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034356&episodeid=23&eventtype=WF"
     },
     {
-      "id": "WF-1034428",
-      "episodeId": "8",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Ghana",
-      "country": "Ghana",
-      "iso3": "GHA",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 5940 ha",
-      "startedAt": "2026-12-08T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T05:04:18",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        -0.5054,
-        8.315
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034428&episodeid=8&eventtype=WF"
-    },
-    {
-      "id": "WF-1034348",
-      "episodeId": "15",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Nigeria",
-      "country": "Nigeria",
-      "iso3": "NGA",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 15743 ha",
-      "startedAt": "2026-12-08T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T05:03:51",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        5.4326,
-        8.5616
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034348&episodeid=15&eventtype=WF"
-    },
-    {
-      "id": "WF-1034497",
-      "episodeId": "4",
+      "id": "WF-1034484",
+      "episodeId": "16",
       "eventType": "WF",
       "eventName": "Wildfire",
       "title": "Forest fires in Australia",
       "country": "Australia",
       "iso3": "AUS",
       "alertLevel": "green",
-      "severity": "Green impact for forestfire in 5897 ha",
-      "startedAt": "2026-12-09T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T05:03:23",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        120.998,
-        -32.4328
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034497&episodeid=4&eventtype=WF"
-    },
-    {
-      "id": "WF-1034442",
-      "episodeId": "15",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 15444 ha",
-      "startedAt": "2026-12-09T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T05:03:14",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        29.4392,
-        5.666
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034442&episodeid=15&eventtype=WF"
-    },
-    {
-      "id": "WF-1034663",
-      "episodeId": "2",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 7493 ha",
-      "startedAt": "2026-12-09T00:00:00",
+      "severity": "Green impact for forestfire in 11794 ha",
+      "startedAt": "2026-12-08T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T05:03:04",
+      "updatedAt": "2026-12-20T09:30:17",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
-        28.7565,
-        5.4752
+        145.5386,
+        -18.1331
       ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034663&episodeid=2&eventtype=WF"
-    },
-    {
-      "id": "WF-1034441",
-      "episodeId": "16",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 23455 ha",
-      "startedAt": "2026-12-09T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T05:03:00",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        28.9468,
-        5.8114
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034441&episodeid=16&eventtype=WF"
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034484&episodeid=16&eventtype=WF"
     },
     {
       "id": "WF-1034483",
@@ -479,7 +353,7 @@
       "severity": "Green impact for forestfire in 12178 ha",
       "startedAt": "2026-12-09T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T05:02:50",
+      "updatedAt": "2026-12-20T09:24:14",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
@@ -500,7 +374,7 @@
       "severity": "Green impact for forestfire in 17441 ha",
       "startedAt": "2026-12-09T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T05:02:41",
+      "updatedAt": "2026-12-20T09:23:21",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
@@ -510,25 +384,46 @@
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034495&episodeid=14&eventtype=WF"
     },
     {
-      "id": "WF-1034496",
-      "episodeId": "6",
+      "id": "WF-1034441",
+      "episodeId": "16",
       "eventType": "WF",
       "eventName": "Wildfire",
       "title": "Forest fires in South Sudan",
       "country": "South Sudan",
       "iso3": "SSD",
       "alertLevel": "green",
-      "severity": "Green impact for forestfire in 10199 ha",
+      "severity": "Green impact for forestfire in 23455 ha",
       "startedAt": "2026-12-09T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T05:02:32",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T09:22:52",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
-        29.975,
-        5.3516
+        28.9468,
+        5.8114
       ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034496&episodeid=6&eventtype=WF"
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034441&episodeid=16&eventtype=WF"
+    },
+    {
+      "id": "WF-1034663",
+      "episodeId": "2",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in South Sudan",
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 7493 ha",
+      "startedAt": "2026-12-09T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T09:18:38",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        28.7565,
+        5.4752
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034663&episodeid=2&eventtype=WF"
     },
     {
       "id": "WF-1034491",
@@ -542,7 +437,7 @@
       "severity": "Green impact for forestfire in 13195 ha",
       "startedAt": "2026-12-10T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T05:02:25",
+      "updatedAt": "2026-12-20T09:10:44",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
@@ -550,27 +445,6 @@
         5.9485
       ],
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034491&episodeid=11&eventtype=WF"
-    },
-    {
-      "id": "WF-1034448",
-      "episodeId": "11",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Cameroon, Chad",
-      "country": "Cameroon, Chad",
-      "iso3": "CMR",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 7258 ha",
-      "startedAt": "2026-12-10T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T05:01:21",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        14.8468,
-        8.4564
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034448&episodeid=11&eventtype=WF"
     },
     {
       "id": "WF-1034549",
@@ -584,7 +458,7 @@
       "severity": "Green impact for forestfire in 8039 ha",
       "startedAt": "2026-12-10T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T05:01:11",
+      "updatedAt": "2026-12-20T09:04:59",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
@@ -605,7 +479,7 @@
       "severity": "Green impact for forestfire in 15268 ha",
       "startedAt": "2026-12-10T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T05:00:36",
+      "updatedAt": "2026-12-20T09:02:12",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
@@ -615,25 +489,46 @@
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034490&episodeid=14&eventtype=WF"
     },
     {
-      "id": "WF-1034493",
-      "episodeId": "9",
+      "id": "WF-1034661",
+      "episodeId": "1",
       "eventType": "WF",
       "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
-      "iso3": "SSD",
+      "title": "Forest fires in Nigeria",
+      "country": "Nigeria",
+      "iso3": "NGA",
       "alertLevel": "green",
-      "severity": "Green impact for forestfire in 7373 ha",
-      "startedAt": "2026-12-10T00:00:00",
+      "severity": "Green impact for forestfire in 5665 ha",
+      "startedAt": "2026-12-11T00:00:00",
       "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T04:58:52",
+      "updatedAt": "2026-12-20T09:01:38",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
-        28.6443,
-        5.9051
+        6.3373,
+        8.1407
       ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034493&episodeid=9&eventtype=WF"
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034661&episodeid=1&eventtype=WF"
+    },
+    {
+      "id": "WF-1034662",
+      "episodeId": "1",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Benin, Nigeria",
+      "country": "Benin, Nigeria",
+      "iso3": "BEN",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 5061 ha",
+      "startedAt": "2026-12-11T00:00:00",
+      "endsAt": "2026-12-19T00:00:00",
+      "updatedAt": "2026-12-20T09:01:29",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        3.9949,
+        10.3486
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034662&episodeid=1&eventtype=WF"
     },
     {
       "id": "WF-1034547",
@@ -647,7 +542,7 @@
       "severity": "Green impact for forestfire in 44473 ha",
       "startedAt": "2026-12-11T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:55:20",
+      "updatedAt": "2026-12-20T09:01:25",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
@@ -655,27 +550,6 @@
         7.793
       ],
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034547&episodeid=11&eventtype=WF"
-    },
-    {
-      "id": "WF-1034436",
-      "episodeId": "25",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Australia",
-      "country": "Australia",
-      "iso3": "AUS",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 24248 ha",
-      "startedAt": "2026-12-11T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T04:54:22",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        143.521,
-        -20.0837
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034436&episodeid=25&eventtype=WF"
     },
     {
       "id": "WF-1034566",
@@ -689,7 +563,7 @@
       "severity": "Green impact for forestfire in 7508 ha",
       "startedAt": "2026-12-11T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:52:50",
+      "updatedAt": "2026-12-20T09:01:09",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
@@ -710,7 +584,7 @@
       "severity": "Green impact for forestfire in 7648 ha",
       "startedAt": "2026-12-11T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:51:25",
+      "updatedAt": "2026-12-20T09:01:02",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
@@ -718,48 +592,6 @@
         8.5984
       ],
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034506&episodeid=9&eventtype=WF"
-    },
-    {
-      "id": "WF-1034508",
-      "episodeId": "9",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Côte d'Ivoire",
-      "country": "Côte d'Ivoire",
-      "iso3": "CIV",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 8830 ha",
-      "startedAt": "2026-12-11T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T04:49:58",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        -3.6453,
-        9.1337
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034508&episodeid=9&eventtype=WF"
-    },
-    {
-      "id": "WF-1034604",
-      "episodeId": "7",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan, Central African Republic",
-      "country": "South Sudan, Central African Republic",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 19575 ha",
-      "startedAt": "2026-12-11T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:47:11",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        26.5052,
-        6.8004
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034604&episodeid=7&eventtype=WF"
     },
     {
       "id": "WF-1034567",
@@ -773,7 +605,7 @@
       "severity": "Green impact for forestfire in 8087 ha",
       "startedAt": "2026-12-11T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:45:29",
+      "updatedAt": "2026-12-20T09:00:19",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
@@ -783,25 +615,109 @@
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034567&episodeid=9&eventtype=WF"
     },
     {
-      "id": "WF-1034623",
-      "episodeId": "5",
+      "id": "EQ-1583491",
+      "episodeId": "1753505",
+      "eventType": "EQ",
+      "eventName": "Earthquake",
+      "title": "Earthquake in Indonesia",
+      "country": "Indonesia",
+      "iso3": "IDN",
+      "alertLevel": "green",
+      "severity": "Magnitude 4.9M, Depth:35km",
+      "startedAt": "2026-12-20T08:16:55",
+      "endsAt": "2026-12-20T08:16:55",
+      "updatedAt": "2026-12-20T08:57:06",
+      "source": "NEIC",
+      "isCurrent": true,
+      "coordinates": [
+        126.098,
+        0.5122
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1583491&episodeid=1753505&eventtype=EQ"
+    },
+    {
+      "id": "WF-1034604",
+      "episodeId": "7",
       "eventType": "WF",
       "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
+      "title": "Forest fires in South Sudan, Central African Republic",
+      "country": "South Sudan, Central African Republic",
       "iso3": "SSD",
       "alertLevel": "green",
-      "severity": "Green impact for forestfire in 6777 ha",
-      "startedAt": "2026-12-12T00:00:00",
+      "severity": "Green impact for forestfire in 19575 ha",
+      "startedAt": "2026-12-11T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:40:05",
+      "updatedAt": "2026-12-20T08:55:40",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
-        26.7471,
-        6.4819
+        26.5052,
+        6.8004
       ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034623&episodeid=5&eventtype=WF"
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034604&episodeid=7&eventtype=WF"
+    },
+    {
+      "id": "WF-1034508",
+      "episodeId": "10",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Côte d'Ivoire",
+      "country": "Côte d'Ivoire",
+      "iso3": "CIV",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 8895 ha",
+      "startedAt": "2026-12-11T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:54:02",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        -3.6449,
+        9.1339
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034508&episodeid=10&eventtype=WF"
+    },
+    {
+      "id": "WF-1034660",
+      "episodeId": "1",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Togo",
+      "country": "Togo",
+      "iso3": "TGO",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 5182 ha",
+      "startedAt": "2026-12-11T00:00:00",
+      "endsAt": "2026-12-19T00:00:00",
+      "updatedAt": "2026-12-20T08:45:37",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        0.8171,
+        9.0544
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034660&episodeid=1&eventtype=WF"
+    },
+    {
+      "id": "WF-1034480",
+      "episodeId": "15",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic",
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 12731 ha",
+      "startedAt": "2026-12-12T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:37:15",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        24.1337,
+        6.9603
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034480&episodeid=15&eventtype=WF"
     },
     {
       "id": "WF-1034542",
@@ -815,7 +731,7 @@
       "severity": "Green impact for forestfire in 17872 ha",
       "startedAt": "2026-12-12T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:37:40",
+      "updatedAt": "2026-12-20T08:36:24",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
@@ -823,6 +739,153 @@
         6.1589
       ],
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034542&episodeid=9&eventtype=WF"
+    },
+    {
+      "id": "WF-1034479",
+      "episodeId": "9",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic",
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 21226 ha",
+      "startedAt": "2026-12-12T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:35:41",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        24.9244,
+        7.1377
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034479&episodeid=9&eventtype=WF"
+    },
+    {
+      "id": "WF-1034541",
+      "episodeId": "11",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic, South Sudan",
+      "country": "Central African Republic, South Sudan",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 12176 ha",
+      "startedAt": "2026-12-12T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:32:43",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        23.9869,
+        8.2183
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034541&episodeid=11&eventtype=WF"
+    },
+    {
+      "id": "WF-1034546",
+      "episodeId": "8",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Ghana",
+      "country": "Ghana",
+      "iso3": "GHA",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 11619 ha",
+      "startedAt": "2026-12-12T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:32:16",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        -1.1837,
+        9.35
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034546&episodeid=8&eventtype=WF"
+    },
+    {
+      "id": "WF-1034654",
+      "episodeId": "4",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in South Sudan",
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 9294 ha",
+      "startedAt": "2026-12-12T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:30:59",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        27.9578,
+        5.9057
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034654&episodeid=4&eventtype=WF"
+    },
+    {
+      "id": "WF-1034621",
+      "episodeId": "5",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic",
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 9509 ha",
+      "startedAt": "2026-12-12T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:29:57",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        21.8116,
+        8.7085
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034621&episodeid=5&eventtype=WF"
+    },
+    {
+      "id": "WF-1034637",
+      "episodeId": "4",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Chad",
+      "country": "Chad",
+      "iso3": "TCD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 5787 ha",
+      "startedAt": "2026-12-12T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:29:10",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        18.7475,
+        9.5558
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034637&episodeid=4&eventtype=WF"
+    },
+    {
+      "id": "WF-1034543",
+      "episodeId": "10",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in South Sudan",
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 9937 ha",
+      "startedAt": "2026-12-12T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:29:02",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        27.9457,
+        6.6699
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034543&episodeid=10&eventtype=WF"
     },
     {
       "id": "WF-1034591",
@@ -836,7 +899,7 @@
       "severity": "Green impact for forestfire in 8108 ha",
       "startedAt": "2026-12-12T00:00:00",
       "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:36:24",
+      "updatedAt": "2026-12-20T08:28:55",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
@@ -846,25 +909,802 @@
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034591&episodeid=6&eventtype=WF"
     },
     {
-      "id": "WF-1034524",
-      "episodeId": "10",
+      "id": "WF-1034623",
+      "episodeId": "5",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in South Sudan",
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 6777 ha",
+      "startedAt": "2026-12-12T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:27:29",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        26.7471,
+        6.4819
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034623&episodeid=5&eventtype=WF"
+    },
+    {
+      "id": "WF-1034659",
+      "episodeId": "1",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Chad",
+      "country": "Chad",
+      "iso3": "TCD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 5238 ha",
+      "startedAt": "2026-12-12T00:00:00",
+      "endsAt": "2026-12-19T00:00:00",
+      "updatedAt": "2026-12-20T08:27:12",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        18.034,
+        9.3924
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034659&episodeid=1&eventtype=WF"
+    },
+    {
+      "id": "WF-1034658",
+      "episodeId": "1",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic, Sudan",
+      "country": "Central African Republic, Sudan",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 5214 ha",
+      "startedAt": "2026-12-12T00:00:00",
+      "endsAt": "2026-12-19T00:00:00",
+      "updatedAt": "2026-12-20T08:27:07",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        23.3643,
+        8.5533
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034658&episodeid=1&eventtype=WF"
+    },
+    {
+      "id": "WF-1034466",
+      "episodeId": "20",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic, South Sudan",
+      "country": "Central African Republic, South Sudan",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 41276 ha",
+      "startedAt": "2026-12-12T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:26:55",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        24.8372,
+        7.4253
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034466&episodeid=20&eventtype=WF"
+    },
+    {
+      "id": "WF-1034489",
+      "episodeId": "12",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in South Sudan",
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 10981 ha",
+      "startedAt": "2026-12-12T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:26:25",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        28.317,
+        5.8919
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034489&episodeid=12&eventtype=WF"
+    },
+    {
+      "id": "WF-1034653",
+      "episodeId": "3",
       "eventType": "WF",
       "eventName": "Wildfire",
       "title": "Forest fires in Central African Republic",
       "country": "Central African Republic",
       "iso3": "CAF",
       "alertLevel": "green",
-      "severity": "Green impact for forestfire in 8322 ha",
-      "startedAt": "2026-12-12T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T04:35:44",
+      "severity": "Green impact for forestfire in 6110 ha",
+      "startedAt": "2026-12-13T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:26:11",
       "source": "GWIS",
       "isCurrent": true,
       "coordinates": [
-        24.6497,
-        7.7273
+        23.3531,
+        8.2693
       ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034524&episodeid=10&eventtype=WF"
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034653&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "WF-1034578",
+      "episodeId": "9",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic, South Sudan",
+      "country": "Central African Republic, South Sudan",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 9267 ha",
+      "startedAt": "2026-12-13T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:24:04",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        24.0884,
+        8.0951
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034578&episodeid=9&eventtype=WF"
+    },
+    {
+      "id": "WF-1034619",
+      "episodeId": "6",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic",
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 7741 ha",
+      "startedAt": "2026-12-13T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:23:45",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        19.4342,
+        8.4624
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034619&episodeid=6&eventtype=WF"
+    },
+    {
+      "id": "WF-1034534",
+      "episodeId": "11",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic",
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 20878 ha",
+      "startedAt": "2026-12-13T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:22:37",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        22.0965,
+        9.0288
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034534&episodeid=11&eventtype=WF"
+    },
+    {
+      "id": "WF-1034537",
+      "episodeId": "7",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Ghana",
+      "country": "Ghana",
+      "iso3": "GHA",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 7492 ha",
+      "startedAt": "2026-12-13T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:21:51",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        -1.0168,
+        7.2785
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034537&episodeid=7&eventtype=WF"
+    },
+    {
+      "id": "EQ-1583489",
+      "episodeId": "1753503",
+      "eventType": "EQ",
+      "eventName": "Earthquake",
+      "title": "Earthquake in Southeast Of Easter Island",
+      "country": "Southeast Of Easter Island",
+      "iso3": "",
+      "alertLevel": "green",
+      "severity": "Magnitude 4.9M, Depth:10km",
+      "startedAt": "2026-12-20T08:01:10",
+      "endsAt": "2026-12-20T08:01:10",
+      "updatedAt": "2026-12-20T08:19:05",
+      "source": "NEIC",
+      "isCurrent": true,
+      "coordinates": [
+        -100.3591,
+        -36.1957
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1583489&episodeid=1753503&eventtype=EQ"
+    },
+    {
+      "id": "WF-1034533",
+      "episodeId": "11",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic",
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 12702 ha",
+      "startedAt": "2026-12-13T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:18:43",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        24.2674,
+        7.8431
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034533&episodeid=11&eventtype=WF"
+    },
+    {
+      "id": "WF-1034657",
+      "episodeId": "2",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Nigeria",
+      "country": "Nigeria",
+      "iso3": "NGA",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 7080 ha",
+      "startedAt": "2026-12-13T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:18:11",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        5.1524,
+        8.2768
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034657&episodeid=2&eventtype=WF"
+    },
+    {
+      "id": "WF-1034563",
+      "episodeId": "7",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Ghana",
+      "country": "Ghana",
+      "iso3": "GHA",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 6697 ha",
+      "startedAt": "2026-12-13T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:17:26",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        -0.7119,
+        7.3552
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034563&episodeid=7&eventtype=WF"
+    },
+    {
+      "id": "WF-1034535",
+      "episodeId": "9",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in South Sudan, Sudan",
+      "country": "South Sudan, Sudan",
+      "iso3": "SSD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 8217 ha",
+      "startedAt": "2026-12-13T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:16:44",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        33.7468,
+        9.6435
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034535&episodeid=9&eventtype=WF"
+    },
+    {
+      "id": "WF-1034656",
+      "episodeId": "1",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Nigeria",
+      "country": "Nigeria",
+      "iso3": "NGA",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 7601 ha",
+      "startedAt": "2026-12-14T00:00:00",
+      "endsAt": "2026-12-19T00:00:00",
+      "updatedAt": "2026-12-20T08:16:14",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        6.5538,
+        7.9555
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034656&episodeid=1&eventtype=WF"
+    },
+    {
+      "id": "WF-1034648",
+      "episodeId": "3",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic, Sudan",
+      "country": "Central African Republic, Sudan",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 6619 ha",
+      "startedAt": "2026-12-14T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:14:17",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        23.5526,
+        8.5464
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034648&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "WF-1034615",
+      "episodeId": "6",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic",
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 9554 ha",
+      "startedAt": "2026-12-15T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:12:57",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        25.0232,
+        7.1864
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034615&episodeid=6&eventtype=WF"
+    },
+    {
+      "id": "WF-1034601",
+      "episodeId": "4",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in South Sudan",
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 5550 ha",
+      "startedAt": "2026-12-15T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:12:23",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        28.2066,
+        5.7321
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034601&episodeid=4&eventtype=WF"
+    },
+    {
+      "id": "WF-1034635",
+      "episodeId": "3",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Ghana",
+      "country": "Ghana",
+      "iso3": "GHA",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 6402 ha",
+      "startedAt": "2026-12-15T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:11:31",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        -1.134,
+        10.012
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034635&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "WF-1034616",
+      "episodeId": "6",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in South Sudan, Central African Republic",
+      "country": "South Sudan, Central African Republic",
+      "iso3": "SSD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 10208 ha",
+      "startedAt": "2026-12-15T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:11:07",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        26.5471,
+        6.5788
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034616&episodeid=6&eventtype=WF"
+    },
+    {
+      "id": "WF-1034599",
+      "episodeId": "7",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic",
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 7579 ha",
+      "startedAt": "2026-12-15T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:08:55",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        24.0147,
+        6.3974
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034599&episodeid=7&eventtype=WF"
+    },
+    {
+      "id": "WF-1034636",
+      "episodeId": "4",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic",
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 9901 ha",
+      "startedAt": "2026-12-15T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:08:04",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        25.0328,
+        6.9775
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034636&episodeid=4&eventtype=WF"
+    },
+    {
+      "id": "WF-1034629",
+      "episodeId": "5",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic",
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 12920 ha",
+      "startedAt": "2026-12-15T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:07:43",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        21.6138,
+        8.7023
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034629&episodeid=5&eventtype=WF"
+    },
+    {
+      "id": "WF-1034627",
+      "episodeId": "4",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Benin",
+      "country": "Benin",
+      "iso3": "BEN",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 7639 ha",
+      "startedAt": "2026-12-15T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:07:20",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        1.4967,
+        10.9994
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034627&episodeid=4&eventtype=WF"
+    },
+    {
+      "id": "WF-1034614",
+      "episodeId": "6",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in South Sudan",
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 16832 ha",
+      "startedAt": "2026-12-15T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:07:16",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        28.4198,
+        5.8308
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034614&episodeid=6&eventtype=WF"
+    },
+    {
+      "id": "WF-1034570",
+      "episodeId": "10",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Australia",
+      "country": "Australia",
+      "iso3": "AUS",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 12841 ha",
+      "startedAt": "2026-12-16T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:06:56",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        131.3404,
+        -29.9238
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034570&episodeid=10&eventtype=WF"
+    },
+    {
+      "id": "WF-1034646",
+      "episodeId": "3",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic",
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 8552 ha",
+      "startedAt": "2026-12-16T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:06:47",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        19.6538,
+        7.8213
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034646&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "WF-1034647",
+      "episodeId": "3",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic",
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 7523 ha",
+      "startedAt": "2026-12-16T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:04:25",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        23.4672,
+        8.4246
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034647&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "WF-1034607",
+      "episodeId": "7",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Australia",
+      "country": "Australia",
+      "iso3": "AUS",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 8700 ha",
+      "startedAt": "2026-12-16T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:03:25",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        131.0932,
+        -29.6781
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034607&episodeid=7&eventtype=WF"
+    },
+    {
+      "id": "WF-1034645",
+      "episodeId": "3",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic",
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 10629 ha",
+      "startedAt": "2026-12-17T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:01:38",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        24.3483,
+        7.6363
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034645&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "WF-1034644",
+      "episodeId": "3",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in South Sudan",
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 7622 ha",
+      "startedAt": "2026-12-17T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:01:19",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        28.6012,
+        5.7379
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034644&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "WF-1034665",
+      "episodeId": "2",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in South Sudan",
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 5477 ha",
+      "startedAt": "2026-12-17T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:01:14",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        31.3683,
+        5.0088
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034665&episodeid=2&eventtype=WF"
+    },
+    {
+      "id": "WF-1034643",
+      "episodeId": "3",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in South Sudan, Central African Republic",
+      "country": "South Sudan, Central African Republic",
+      "iso3": "SSD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 7835 ha",
+      "startedAt": "2026-12-17T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:01:10",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        26.528,
+        6.091
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034643&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "WF-1034641",
+      "episodeId": "4",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Australia",
+      "country": "Australia",
+      "iso3": "AUS",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 8653 ha",
+      "startedAt": "2026-12-18T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:01:07",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        126.3117,
+        -29.8317
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034641&episodeid=4&eventtype=WF"
+    },
+    {
+      "id": "WF-1034642",
+      "episodeId": "3",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in South Sudan",
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 8911 ha",
+      "startedAt": "2026-12-19T00:00:00",
+      "endsAt": "2026-12-20T00:00:00",
+      "updatedAt": "2026-12-20T08:00:34",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        28.3353,
+        6.0238
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034642&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "EQ-1583481",
+      "episodeId": "1753492",
+      "eventType": "EQ",
+      "eventName": "Earthquake",
+      "title": "Earthquake in Nicaragua",
+      "country": "Nicaragua",
+      "iso3": "NIC",
+      "alertLevel": "green",
+      "severity": "Magnitude 4.9M, Depth:123.393km",
+      "startedAt": "2026-12-20T05:48:14",
+      "endsAt": "2026-12-20T05:48:14",
+      "updatedAt": "2026-12-20T06:28:25",
+      "source": "NEIC",
+      "isCurrent": true,
+      "coordinates": [
+        -87.1141,
+        12.4815
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1583481&episodeid=1753492&eventtype=EQ"
+    },
+    {
+      "id": "EQ-1583477",
+      "episodeId": "1753487",
+      "eventType": "EQ",
+      "eventName": "Earthquake",
+      "title": "Earthquake in Indonesia",
+      "country": "Indonesia",
+      "iso3": "IDN",
+      "alertLevel": "green",
+      "severity": "Magnitude 4.6M, Depth:73.315km",
+      "startedAt": "2026-12-20T04:49:09",
+      "endsAt": "2026-12-20T04:49:09",
+      "updatedAt": "2026-12-20T05:29:25",
+      "source": "NEIC",
+      "isCurrent": true,
+      "coordinates": [
+        130.3766,
+        -5.3676
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1583477&episodeid=1753487&eventtype=EQ"
     },
     {
       "id": "EQ-1583468",
@@ -888,69 +1728,6 @@
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1583468&episodeid=1753475&eventtype=EQ"
     },
     {
-      "id": "WF-1034654",
-      "episodeId": "3",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 9101 ha",
-      "startedAt": "2026-12-12T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:34:40",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        27.9572,
-        5.9053
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034654&episodeid=3&eventtype=WF"
-    },
-    {
-      "id": "WF-1034621",
-      "episodeId": "5",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic",
-      "country": "Central African Republic",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 9509 ha",
-      "startedAt": "2026-12-12T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:34:11",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        21.8116,
-        8.7085
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034621&episodeid=5&eventtype=WF"
-    },
-    {
-      "id": "WF-1034543",
-      "episodeId": "10",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 9937 ha",
-      "startedAt": "2026-12-12T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:33:35",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        27.9457,
-        6.6699
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034543&episodeid=10&eventtype=WF"
-    },
-    {
       "id": "EQ-1583471",
       "episodeId": "1753480",
       "eventType": "EQ",
@@ -972,195 +1749,6 @@
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1583471&episodeid=1753480&eventtype=EQ"
     },
     {
-      "id": "WF-1034489",
-      "episodeId": "11",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 10970 ha",
-      "startedAt": "2026-12-12T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:32:37",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        28.3169,
-        5.8918
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034489&episodeid=11&eventtype=WF"
-    },
-    {
-      "id": "WF-1034479",
-      "episodeId": "9",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic",
-      "country": "Central African Republic",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 21226 ha",
-      "startedAt": "2026-12-12T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:32:24",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        24.9244,
-        7.1377
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034479&episodeid=9&eventtype=WF"
-    },
-    {
-      "id": "WF-1034541",
-      "episodeId": "11",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic, South Sudan",
-      "country": "Central African Republic, South Sudan",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 12176 ha",
-      "startedAt": "2026-12-12T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:32:05",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        23.9869,
-        8.2183
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034541&episodeid=11&eventtype=WF"
-    },
-    {
-      "id": "WF-1034505",
-      "episodeId": "6",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Côte d'Ivoire",
-      "country": "Côte d'Ivoire",
-      "iso3": "CIV",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 12333 ha",
-      "startedAt": "2026-12-12T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T04:31:59",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        -3.525,
-        8.9475
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034505&episodeid=6&eventtype=WF"
-    },
-    {
-      "id": "WF-1034480",
-      "episodeId": "15",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic",
-      "country": "Central African Republic",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 12731 ha",
-      "startedAt": "2026-12-12T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:31:42",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        24.1337,
-        6.9603
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034480&episodeid=15&eventtype=WF"
-    },
-    {
-      "id": "WF-1034466",
-      "episodeId": "20",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic, South Sudan",
-      "country": "Central African Republic, South Sudan",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 41276 ha",
-      "startedAt": "2026-12-12T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:31:32",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        24.8372,
-        7.4253
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034466&episodeid=20&eventtype=WF"
-    },
-    {
-      "id": "WF-1034637",
-      "episodeId": "4",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Chad",
-      "country": "Chad",
-      "iso3": "TCD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 5787 ha",
-      "startedAt": "2026-12-12T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:31:26",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        18.7475,
-        9.5558
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034637&episodeid=4&eventtype=WF"
-    },
-    {
-      "id": "WF-1034535",
-      "episodeId": "8",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan, Sudan",
-      "country": "South Sudan, Sudan",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 8215 ha",
-      "startedAt": "2026-12-13T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:29:31",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        33.7469,
-        9.6435
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034535&episodeid=8&eventtype=WF"
-    },
-    {
-      "id": "WF-1034530",
-      "episodeId": "11",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Australia",
-      "country": "Australia",
-      "iso3": "AUS",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 7816 ha",
-      "startedAt": "2026-12-13T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T04:28:01",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        144.1847,
-        -16.7271
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034530&episodeid=11&eventtype=WF"
-    },
-    {
       "id": "EQ-1583470",
       "episodeId": "1753478",
       "eventType": "EQ",
@@ -1180,447 +1768,6 @@
         -31.247
       ],
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1583470&episodeid=1753478&eventtype=EQ"
-    },
-    {
-      "id": "WF-1034619",
-      "episodeId": "6",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic",
-      "country": "Central African Republic",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 7741 ha",
-      "startedAt": "2026-12-13T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:26:50",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        19.4342,
-        8.4624
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034619&episodeid=6&eventtype=WF"
-    },
-    {
-      "id": "WF-1034533",
-      "episodeId": "11",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic",
-      "country": "Central African Republic",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 12702 ha",
-      "startedAt": "2026-12-13T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:25:32",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        24.2674,
-        7.8431
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034533&episodeid=11&eventtype=WF"
-    },
-    {
-      "id": "WF-1034653",
-      "episodeId": "3",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic",
-      "country": "Central African Republic",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 6110 ha",
-      "startedAt": "2026-12-13T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:18:22",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        23.3531,
-        8.2693
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034653&episodeid=3&eventtype=WF"
-    },
-    {
-      "id": "WF-1034578",
-      "episodeId": "9",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic, South Sudan",
-      "country": "Central African Republic, South Sudan",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 9267 ha",
-      "startedAt": "2026-12-13T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:17:13",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        24.0884,
-        8.0951
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034578&episodeid=9&eventtype=WF"
-    },
-    {
-      "id": "WF-1034534",
-      "episodeId": "11",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic",
-      "country": "Central African Republic",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 20878 ha",
-      "startedAt": "2026-12-13T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:16:41",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        22.0965,
-        9.0288
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034534&episodeid=11&eventtype=WF"
-    },
-    {
-      "id": "WF-1034648",
-      "episodeId": "3",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic, Sudan",
-      "country": "Central African Republic, Sudan",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 6619 ha",
-      "startedAt": "2026-12-14T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:13:00",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        23.5526,
-        8.5464
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034648&episodeid=3&eventtype=WF"
-    },
-    {
-      "id": "WF-1034599",
-      "episodeId": "7",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic",
-      "country": "Central African Republic",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 7579 ha",
-      "startedAt": "2026-12-15T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:12:14",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        24.0147,
-        6.3974
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034599&episodeid=7&eventtype=WF"
-    },
-    {
-      "id": "WF-1034636",
-      "episodeId": "4",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic",
-      "country": "Central African Republic",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 9901 ha",
-      "startedAt": "2026-12-15T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:11:51",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        25.0328,
-        6.9775
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034636&episodeid=4&eventtype=WF"
-    },
-    {
-      "id": "WF-1034614",
-      "episodeId": "6",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 16832 ha",
-      "startedAt": "2026-12-15T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:11:29",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        28.4198,
-        5.8308
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034614&episodeid=6&eventtype=WF"
-    },
-    {
-      "id": "WF-1034601",
-      "episodeId": "4",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 5550 ha",
-      "startedAt": "2026-12-15T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:09:33",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        28.2066,
-        5.7321
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034601&episodeid=4&eventtype=WF"
-    },
-    {
-      "id": "WF-1034615",
-      "episodeId": "6",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic",
-      "country": "Central African Republic",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 9554 ha",
-      "startedAt": "2026-12-15T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:07:50",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        25.0232,
-        7.1864
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034615&episodeid=6&eventtype=WF"
-    },
-    {
-      "id": "WF-1034616",
-      "episodeId": "6",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan, Central African Republic",
-      "country": "South Sudan, Central African Republic",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 10208 ha",
-      "startedAt": "2026-12-15T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:06:23",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        26.5471,
-        6.5788
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034616&episodeid=6&eventtype=WF"
-    },
-    {
-      "id": "WF-1034629",
-      "episodeId": "5",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic",
-      "country": "Central African Republic",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 12920 ha",
-      "startedAt": "2026-12-15T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:04:38",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        21.6138,
-        8.7023
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034629&episodeid=5&eventtype=WF"
-    },
-    {
-      "id": "WF-1034528",
-      "episodeId": "12",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Australia",
-      "country": "Australia",
-      "iso3": "AUS",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 19440 ha",
-      "startedAt": "2026-12-16T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-20T04:03:35",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        143.0526,
-        -16.1302
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034528&episodeid=12&eventtype=WF"
-    },
-    {
-      "id": "WF-1034647",
-      "episodeId": "3",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic",
-      "country": "Central African Republic",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 7523 ha",
-      "startedAt": "2026-12-16T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:02:42",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        23.4672,
-        8.4246
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034647&episodeid=3&eventtype=WF"
-    },
-    {
-      "id": "WF-1034646",
-      "episodeId": "3",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic",
-      "country": "Central African Republic",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 8552 ha",
-      "startedAt": "2026-12-16T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:02:16",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        19.6538,
-        7.8213
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034646&episodeid=3&eventtype=WF"
-    },
-    {
-      "id": "WF-1034665",
-      "episodeId": "1",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 5231 ha",
-      "startedAt": "2026-12-17T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:02:13",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        31.3673,
-        5.0076
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034665&episodeid=1&eventtype=WF"
-    },
-    {
-      "id": "WF-1034644",
-      "episodeId": "3",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 7622 ha",
-      "startedAt": "2026-12-17T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:02:07",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        28.6012,
-        5.7379
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034644&episodeid=3&eventtype=WF"
-    },
-    {
-      "id": "WF-1034645",
-      "episodeId": "3",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic",
-      "country": "Central African Republic",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 10629 ha",
-      "startedAt": "2026-12-17T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:02:03",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        24.3483,
-        7.6363
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034645&episodeid=3&eventtype=WF"
-    },
-    {
-      "id": "WF-1034643",
-      "episodeId": "3",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan, Central African Republic",
-      "country": "South Sudan, Central African Republic",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 7835 ha",
-      "startedAt": "2026-12-17T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:01:37",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        26.528,
-        6.091
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034643&episodeid=3&eventtype=WF"
-    },
-    {
-      "id": "WF-1034642",
-      "episodeId": "3",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 8911 ha",
-      "startedAt": "2026-12-19T00:00:00",
-      "endsAt": "2026-12-20T00:00:00",
-      "updatedAt": "2026-12-20T04:01:17",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        28.3353,
-        6.0238
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034642&episodeid=3&eventtype=WF"
     },
     {
       "id": "EQ-1583448",
@@ -1663,27 +1810,6 @@
         19.8674
       ],
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1583445&episodeid=1753451&eventtype=EQ"
-    },
-    {
-      "id": "FL-1104253",
-      "episodeId": "120",
-      "eventType": "FL",
-      "eventName": "Flood",
-      "title": "Flood in Indonesia",
-      "country": "Indonesia",
-      "iso3": "IDN",
-      "alertLevel": "green",
-      "severity": "Magnitude 0",
-      "startedAt": "2026-10-24T01:00:00",
-      "endsAt": "2026-12-19T01:00:00",
-      "updatedAt": "2026-12-20T00:09:15",
-      "source": "GLOFAS",
-      "isCurrent": true,
-      "coordinates": [
-        100.6133,
-        -0.5828
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=120&eventtype=FL"
     },
     {
       "id": "EQ-1583419",
@@ -1747,111 +1873,6 @@
         -11.6288
       ],
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1583427&episodeid=1753430&eventtype=EQ"
-    },
-    {
-      "id": "WF-1034519",
-      "episodeId": "9",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 6631 ha",
-      "startedAt": "2026-12-04T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-19T22:36:20",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        27.1281,
-        6.6189
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034519&episodeid=9&eventtype=WF"
-    },
-    {
-      "id": "WF-1034378",
-      "episodeId": "16",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 7957 ha",
-      "startedAt": "2026-12-04T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-19T22:32:51",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        31.1843,
-        9.1837
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034378&episodeid=16&eventtype=WF"
-    },
-    {
-      "id": "WF-1034426",
-      "episodeId": "14",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic",
-      "country": "Central African Republic",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 13456 ha",
-      "startedAt": "2026-12-04T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-19T22:32:19",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        21.2407,
-        8.8496
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034426&episodeid=14&eventtype=WF"
-    },
-    {
-      "id": "WF-1034465",
-      "episodeId": "10",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Central African Republic",
-      "country": "Central African Republic",
-      "iso3": "CAF",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 6041 ha",
-      "startedAt": "2026-12-04T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-19T22:31:46",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        22.1435,
-        8.8256
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034465&episodeid=10&eventtype=WF"
-    },
-    {
-      "id": "WF-1034520",
-      "episodeId": "5",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in Nigeria",
-      "country": "Nigeria",
-      "iso3": "NGA",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 10199 ha",
-      "startedAt": "2026-12-04T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-19T22:30:10",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        8.1597,
-        7.6461
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034520&episodeid=5&eventtype=WF"
     },
     {
       "id": "EQ-1583418",
@@ -1936,27 +1957,6 @@
         36.46
       ],
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1583370&episodeid=1753371&eventtype=EQ"
-    },
-    {
-      "id": "WF-1034318",
-      "episodeId": "20",
-      "eventType": "WF",
-      "eventName": "Wildfire",
-      "title": "Forest fires in South Sudan",
-      "country": "South Sudan",
-      "iso3": "SSD",
-      "alertLevel": "green",
-      "severity": "Green impact for forestfire in 13644 ha",
-      "startedAt": "2026-12-04T00:00:00",
-      "endsAt": "2026-12-19T00:00:00",
-      "updatedAt": "2026-12-19T13:57:26",
-      "source": "GWIS",
-      "isCurrent": true,
-      "coordinates": [
-        26.9805,
-        6.793
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034318&episodeid=20&eventtype=WF"
     },
     {
       "id": "EQ-1583340",
