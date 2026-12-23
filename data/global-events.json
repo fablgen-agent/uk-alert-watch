@@ -1,10 +1,94 @@
 {
-  "checkedAt": "2026-12-23T01:22:20.704Z",
+  "checkedAt": "2026-12-23T07:35:14.626Z",
   "sourceStatus": "ok",
   "sourceName": "Global Disaster Alert and Coordination System, GDACS",
   "sourceUrl": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/events4app",
   "coverage": "Worldwide sudden-onset disaster events tracked by GDACS; not a complete national emergency-alert feed",
   "events": [
+    {
+      "id": "EQ-1583958",
+      "episodeId": "1754011",
+      "eventType": "EQ",
+      "eventName": "Earthquake",
+      "title": "Earthquake in South Of Fiji Islands",
+      "country": "South Of Fiji Islands",
+      "iso3": "",
+      "alertLevel": "green",
+      "severity": "Magnitude 4.9M, Depth:521.751km",
+      "startedAt": "2026-12-23T07:10:52",
+      "endsAt": "2026-12-23T07:10:52",
+      "updatedAt": "2026-12-23T07:31:22",
+      "source": "NEIC",
+      "isCurrent": true,
+      "coordinates": [
+        179.9064,
+        -23.7772
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1583958&episodeid=1754011&eventtype=EQ"
+    },
+    {
+      "id": "EQ-1583930",
+      "episodeId": "1754000",
+      "eventType": "EQ",
+      "eventName": "Earthquake",
+      "title": "Earthquake in Panama",
+      "country": "Panama",
+      "iso3": "PAN",
+      "alertLevel": "green",
+      "severity": "Magnitude 4.7M, Depth:10km",
+      "startedAt": "2026-12-23T00:45:13",
+      "endsAt": "2026-12-23T00:45:13",
+      "updatedAt": "2026-12-23T05:24:22",
+      "source": "NEIC",
+      "isCurrent": true,
+      "coordinates": [
+        -80.3572,
+        7.406
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1583930&episodeid=1754000&eventtype=EQ"
+    },
+    {
+      "id": "EQ-1583919",
+      "episodeId": "1753998",
+      "eventType": "EQ",
+      "eventName": "Earthquake",
+      "title": "Earthquake in Argentina",
+      "country": "Argentina",
+      "iso3": "ARG",
+      "alertLevel": "green",
+      "severity": "Magnitude 4.7M, Depth:266.679km",
+      "startedAt": "2026-12-23T00:05:05",
+      "endsAt": "2026-12-23T00:05:05",
+      "updatedAt": "2026-12-23T05:10:25",
+      "source": "NEIC",
+      "isCurrent": true,
+      "coordinates": [
+        -66.1691,
+        -22.3661
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1583919&episodeid=1753998&eventtype=EQ"
+    },
+    {
+      "id": "TC-1001357",
+      "episodeId": "2",
+      "eventType": "TC",
+      "eventName": "Tropical cyclone",
+      "title": "Tropical Cyclone ZITA-26",
+      "country": "French Polynesia",
+      "iso3": "PYF",
+      "alertLevel": "green",
+      "severity": "Tropical Storm (maximum wind speed of 130 km/h)",
+      "startedAt": "2026-12-22T06:00:00",
+      "endsAt": "2026-12-22T18:00:00",
+      "updatedAt": "2026-12-23T05:05:01",
+      "source": "JTWC",
+      "isCurrent": true,
+      "coordinates": [
+        -148,
+        -11.6
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1001357&episodeid=2&eventtype=TC"
+    },
     {
       "id": "FL-1104328",
       "episodeId": "5",
@@ -825,6 +909,27 @@
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034537&episodeid=9&eventtype=WF"
     },
     {
+      "id": "WF-1034720",
+      "episodeId": "1",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in South Sudan",
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 12011 ha",
+      "startedAt": "2026-12-13T00:00:00",
+      "endsAt": "2026-12-22T00:00:00",
+      "updatedAt": "2026-12-23T00:07:36",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        29.8337,
+        5.2397
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034720&episodeid=1&eventtype=WF"
+    },
+    {
       "id": "WF-1034702",
       "episodeId": "2",
       "eventType": "WF",
@@ -991,6 +1096,153 @@
         8.2762
       ],
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034657&episodeid=5&eventtype=WF"
+    },
+    {
+      "id": "WF-1034656",
+      "episodeId": "5",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Nigeria",
+      "country": "Nigeria",
+      "iso3": "NGA",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 10768 ha",
+      "startedAt": "2026-12-14T00:00:00",
+      "endsAt": "2026-12-22T00:00:00",
+      "updatedAt": "2026-12-23T00:06:36",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        6.5522,
+        7.9489
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034656&episodeid=5&eventtype=WF"
+    },
+    {
+      "id": "WF-1034683",
+      "episodeId": "3",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in South Sudan",
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 5806 ha",
+      "startedAt": "2026-12-14T00:00:00",
+      "endsAt": "2026-12-22T00:00:00",
+      "updatedAt": "2026-12-23T00:06:26",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        29.0935,
+        5.164
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034683&episodeid=3&eventtype=WF"
+    },
+    {
+      "id": "WF-1034648",
+      "episodeId": "7",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic, Sudan",
+      "country": "Central African Republic, Sudan",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 8027 ha",
+      "startedAt": "2026-12-14T00:00:00",
+      "endsAt": "2026-12-22T00:00:00",
+      "updatedAt": "2026-12-23T00:06:09",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        23.5448,
+        8.5473
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034648&episodeid=7&eventtype=WF"
+    },
+    {
+      "id": "WF-1034711",
+      "episodeId": "2",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Ghana",
+      "country": "Ghana",
+      "iso3": "GHA",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 7093 ha",
+      "startedAt": "2026-12-14T00:00:00",
+      "endsAt": "2026-12-22T00:00:00",
+      "updatedAt": "2026-12-23T00:05:55",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        -0.6099,
+        7.4088
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034711&episodeid=2&eventtype=WF"
+    },
+    {
+      "id": "WF-1034712",
+      "episodeId": "2",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Senegal",
+      "country": "Senegal",
+      "iso3": "SEN",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 5325 ha",
+      "startedAt": "2026-12-14T00:00:00",
+      "endsAt": "2026-12-22T00:00:00",
+      "updatedAt": "2026-12-23T00:05:47",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        -12.5349,
+        13.1287
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034712&episodeid=2&eventtype=WF"
+    },
+    {
+      "id": "WF-1034671",
+      "episodeId": "7",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in South Sudan",
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 44589 ha",
+      "startedAt": "2026-12-14T00:00:00",
+      "endsAt": "2026-12-22T00:00:00",
+      "updatedAt": "2026-12-23T00:05:41",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        28.3696,
+        5.771
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034671&episodeid=7&eventtype=WF"
+    },
+    {
+      "id": "WF-1034599",
+      "episodeId": "14",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in Central African Republic",
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 8731 ha",
+      "startedAt": "2026-12-15T00:00:00",
+      "endsAt": "2026-12-22T00:00:00",
+      "updatedAt": "2026-12-23T00:04:59",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        24.0187,
+        6.4042
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034599&episodeid=14&eventtype=WF"
     },
     {
       "id": "WF-1034626",
@@ -1455,27 +1707,6 @@
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1583762&episodeid=1753966&eventtype=EQ"
     },
     {
-      "id": "TC-1001357",
-      "episodeId": "2",
-      "eventType": "TC",
-      "eventName": "Tropical cyclone",
-      "title": "Tropical Cyclone ZITA-26",
-      "country": "French Polynesia",
-      "iso3": "PYF",
-      "alertLevel": "green",
-      "severity": "Tropical Storm (maximum wind speed of 130 km/h)",
-      "startedAt": "2026-12-22T06:00:00",
-      "endsAt": "2026-12-22T18:00:00",
-      "updatedAt": "2026-12-22T23:05:04",
-      "source": "JTWC",
-      "isCurrent": true,
-      "coordinates": [
-        -148,
-        -11.6
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1001357&episodeid=2&eventtype=TC"
-    },
-    {
       "id": "EQ-1583905",
       "episodeId": "1753952",
       "eventType": "EQ",
@@ -1665,6 +1896,27 @@
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1583879&episodeid=1753927&eventtype=EQ"
     },
     {
+      "id": "WF-1034649",
+      "episodeId": "6",
+      "eventType": "WF",
+      "eventName": "Wildfire",
+      "title": "Forest fires in South Sudan",
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "alertLevel": "green",
+      "severity": "Green impact for forestfire in 10326 ha",
+      "startedAt": "2026-12-14T00:00:00",
+      "endsAt": "2026-12-22T00:00:00",
+      "updatedAt": "2026-12-22T16:05:04",
+      "source": "GWIS",
+      "isCurrent": true,
+      "coordinates": [
+        29.8402,
+        5.2511
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1034649&episodeid=6&eventtype=WF"
+    },
+    {
       "id": "EQ-1583873",
       "episodeId": "1753914",
       "eventType": "EQ",
@@ -1747,258 +1999,6 @@
         -4.4557
       ],
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1104329&episodeid=1&eventtype=FL"
-    },
-    {
-      "id": "DR-1027462",
-      "episodeId": "6",
-      "eventType": "DR",
-      "eventName": "Drought",
-      "title": "Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
-      "country": "Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand",
-      "iso3": "BGD",
-      "alertLevel": "green",
-      "severity": "Minor impact for agricultural drought in 676505 km2",
-      "startedAt": "2026-05-21T00:00:00",
-      "endsAt": "2026-12-22T08:38:13",
-      "updatedAt": "2026-12-22T08:38:13",
-      "source": "GDO",
-      "isCurrent": false,
-      "coordinates": [
-        97.496,
-        25.969
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=6&eventtype=DR"
-    },
-    {
-      "id": "DR-1018546",
-      "episodeId": "24",
-      "eventType": "DR",
-      "eventName": "Drought",
-      "title": "Drought in United States",
-      "country": "United States",
-      "iso3": "USA",
-      "alertLevel": "green",
-      "severity": "Minor impact for agricultural drought in 80372 km2",
-      "startedAt": "2025-08-21T00:00:00",
-      "endsAt": "2026-12-22T08:38:11",
-      "updatedAt": "2026-12-22T08:38:11",
-      "source": "GDO",
-      "isCurrent": false,
-      "coordinates": [
-        -94.242,
-        36.055
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1018546&episodeid=24&eventtype=DR"
-    },
-    {
-      "id": "DR-1027737",
-      "episodeId": "5",
-      "eventType": "DR",
-      "eventName": "Drought",
-      "title": "Drought in New Zealand",
-      "country": "New Zealand",
-      "iso3": "NZL",
-      "alertLevel": "green",
-      "severity": "Minor impact for agricultural drought in 18036 km2",
-      "startedAt": "2026-07-21T00:00:00",
-      "endsAt": "2026-12-22T08:38:09",
-      "updatedAt": "2026-12-22T08:38:09",
-      "source": "GDO",
-      "isCurrent": false,
-      "coordinates": [
-        175.181,
-        -37.709
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1027737&episodeid=5&eventtype=DR"
-    },
-    {
-      "id": "DR-1027575",
-      "episodeId": "12",
-      "eventType": "DR",
-      "eventName": "Drought",
-      "title": "Drought in India",
-      "country": "India",
-      "iso3": "IND",
-      "alertLevel": "green",
-      "severity": "Minor impact for agricultural drought in 477462 km2",
-      "startedAt": "2026-06-21T00:00:00",
-      "endsAt": "2026-12-22T08:38:06",
-      "updatedAt": "2026-12-22T08:38:06",
-      "source": "GDO",
-      "isCurrent": false,
-      "coordinates": [
-        76.815,
-        17.561
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1027575&episodeid=12&eventtype=DR"
-    },
-    {
-      "id": "DR-1027491",
-      "episodeId": "16",
-      "eventType": "DR",
-      "eventName": "Drought",
-      "title": "Drought in China, Kazakhstan, Mongolia",
-      "country": "China, Kazakhstan, Mongolia",
-      "iso3": "CHN",
-      "alertLevel": "green",
-      "severity": "Minor impact for agricultural drought in 138917 km2",
-      "startedAt": "2026-06-21T00:00:00",
-      "endsAt": "2026-12-22T08:38:04",
-      "updatedAt": "2026-12-22T08:38:04",
-      "source": "GDO",
-      "isCurrent": false,
-      "coordinates": [
-        76.87,
-        45.092
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1027491&episodeid=16&eventtype=DR"
-    },
-    {
-      "id": "DR-1027450",
-      "episodeId": "17",
-      "eventType": "DR",
-      "eventName": "Drought",
-      "title": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda",
-      "country": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda",
-      "iso3": "BDI",
-      "alertLevel": "orange",
-      "severity": "Medium impact for agricultural drought in 1009449 km2",
-      "startedAt": "2026-05-21T00:00:00",
-      "endsAt": "2026-12-22T08:38:01",
-      "updatedAt": "2026-12-22T08:38:01",
-      "source": "GDO",
-      "isCurrent": false,
-      "coordinates": [
-        30.407,
-        8.333
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=17&eventtype=DR"
-    },
-    {
-      "id": "DR-1027449",
-      "episodeId": "18",
-      "eventType": "DR",
-      "eventName": "Drought",
-      "title": "Drought in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
-      "country": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
-      "iso3": "BLZ",
-      "alertLevel": "orange",
-      "severity": "Medium impact for agricultural drought in 433400 km2",
-      "startedAt": "2026-05-11T00:00:00",
-      "endsAt": "2026-12-22T08:37:58",
-      "updatedAt": "2026-12-22T08:37:59",
-      "source": "GDO",
-      "isCurrent": false,
-      "coordinates": [
-        -93.728,
-        17.245
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1027449&episodeid=18&eventtype=DR"
-    },
-    {
-      "id": "DR-1023877",
-      "episodeId": "18",
-      "eventType": "DR",
-      "eventName": "Drought",
-      "title": "Drought in Aruba, Bolivia, Brazil, Colombia, , Guyana, Panama, Peru, Suriname, Venezuela",
-      "country": "Aruba, Bolivia, Brazil, Colombia, , Guyana, Panama, Peru, Suriname, Venezuela",
-      "iso3": "ABW",
-      "alertLevel": "orange",
-      "severity": "Medium impact for agricultural drought in 1596016 km2",
-      "startedAt": "2022-09-21T00:00:00",
-      "endsAt": "2026-12-22T08:37:55",
-      "updatedAt": "2026-12-22T08:37:56",
-      "source": "GDO",
-      "isCurrent": false,
-      "coordinates": [
-        -69.766,
-        8.664
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=18&eventtype=DR"
-    },
-    {
-      "id": "DR-1018545",
-      "episodeId": "24",
-      "eventType": "DR",
-      "eventName": "Drought",
-      "title": "Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
-      "country": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
-      "iso3": "BRN",
-      "alertLevel": "orange",
-      "severity": "Medium impact for agricultural drought in 763531 km2",
-      "startedAt": "2026-03-21T00:00:00",
-      "endsAt": "2026-12-22T08:37:49",
-      "updatedAt": "2026-12-22T08:37:49",
-      "source": "GDO",
-      "isCurrent": false,
-      "coordinates": [
-        107.999,
-        13.746
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=24&eventtype=DR"
-    },
-    {
-      "id": "DR-1018344",
-      "episodeId": "32",
-      "eventType": "DR",
-      "eventName": "Drought",
-      "title": "Drought in Angola, Democratic Republic of Congo, Republic of Congo, Cameroon, Gabon, Equatorial Guinea",
-      "country": "Angola, Democratic Republic of Congo, Republic of Congo, Cameroon, Gabon, Equatorial Guinea",
-      "iso3": "AGO",
-      "alertLevel": "green",
-      "severity": "Minor impact for agricultural drought in 70768 km2",
-      "startedAt": "2025-12-21T00:00:00",
-      "endsAt": "2026-12-22T08:37:47",
-      "updatedAt": "2026-12-22T08:37:47",
-      "source": "GDO",
-      "isCurrent": false,
-      "coordinates": [
-        10.898,
-        -0.308
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1018344&episodeid=32&eventtype=DR"
-    },
-    {
-      "id": "DR-1018431",
-      "episodeId": "24",
-      "eventType": "DR",
-      "eventName": "Drought",
-      "title": "Drought in Madagascar",
-      "country": "Madagascar",
-      "iso3": "MDG",
-      "alertLevel": "green",
-      "severity": "Minor impact for agricultural drought in 62706 km2",
-      "startedAt": "2025-11-21T00:00:00",
-      "endsAt": "2026-12-22T08:37:45",
-      "updatedAt": "2026-12-22T08:37:45",
-      "source": "GDO",
-      "isCurrent": false,
-      "coordinates": [
-        48.326,
-        -16.91
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1018431&episodeid=24&eventtype=DR"
-    },
-    {
-      "id": "DR-1018332",
-      "episodeId": "31",
-      "eventType": "DR",
-      "eventName": "Drought",
-      "title": "Drought in Austria, Switzerland, Germany, Denmark, Spain, France, Italy, Sweden",
-      "country": "Austria, Switzerland, Germany, Denmark, Spain, France, Italy, Sweden",
-      "iso3": "AUT",
-      "alertLevel": "green",
-      "severity": "Minor impact for agricultural drought in 91433 km2",
-      "startedAt": "2025-12-21T00:00:00",
-      "endsAt": "2026-12-22T08:37:34",
-      "updatedAt": "2026-12-22T08:37:41",
-      "source": "GDO",
-      "isCurrent": false,
-      "coordinates": [
-        6.518,
-        47.27
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1018332&episodeid=31&eventtype=DR"
     },
     {
       "id": "FL-1104253",
