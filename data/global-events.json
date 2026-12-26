@@ -1,10 +1,31 @@
 {
-  "checkedAt": "2026-12-25T23:57:59.595Z",
+  "checkedAt": "2026-12-26T05:05:54.737Z",
   "sourceStatus": "ok",
   "sourceName": "Global Disaster Alert and Coordination System, GDACS",
   "sourceUrl": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/events4app",
   "coverage": "Worldwide sudden-onset disaster events tracked by GDACS; not a complete national emergency-alert feed",
   "events": [
+    {
+      "id": "EQ-1584407",
+      "episodeId": "1754514",
+      "eventType": "EQ",
+      "eventName": "Earthquake",
+      "title": "Earthquake in Japan",
+      "country": "Japan",
+      "iso3": "JPN",
+      "alertLevel": "green",
+      "severity": "Magnitude 4.6M, Depth:48.744km",
+      "startedAt": "2026-12-26T01:53:56",
+      "endsAt": "2026-12-26T01:53:56",
+      "updatedAt": "2026-12-26T03:28:22",
+      "source": "NEIC",
+      "isCurrent": true,
+      "coordinates": [
+        131.4107,
+        31.3369
+      ],
+      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1584407&episodeid=1754514&eventtype=EQ"
+    },
     {
       "id": "EQ-1584383",
       "episodeId": "1754476",
@@ -2083,27 +2104,6 @@
         -57.7781
       ],
       "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1584034&episodeid=1754094&eventtype=EQ"
-    },
-    {
-      "id": "EQ-1584031",
-      "episodeId": "1754092",
-      "eventType": "EQ",
-      "eventName": "Earthquake",
-      "title": "Earthquake in Chile",
-      "country": "Chile",
-      "iso3": "CHL",
-      "alertLevel": "green",
-      "severity": "Magnitude 4.9M, Depth:89.38km",
-      "startedAt": "2026-12-23T15:57:04",
-      "endsAt": "2026-12-23T15:57:04",
-      "updatedAt": "2026-12-23T16:37:23",
-      "source": "NEIC",
-      "isCurrent": true,
-      "coordinates": [
-        -70.026,
-        -27.9537
-      ],
-      "officialUrl": "https://www.gdacs.org/report.aspx?eventid=1584031&episodeid=1754092&eventtype=EQ"
     }
   ]
 }
